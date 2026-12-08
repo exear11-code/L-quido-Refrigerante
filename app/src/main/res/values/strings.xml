@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">HyperBoost Pro</string>
+    <string name="accessibility_service_label">HyperBoost Control de Energía</string>
+    <string name="accessibility_service_desc">Permite abrir el menú nativo de Apagar/Reiniciar y bloquear o hibernar el Poco F7 Ultra desde HyperBoost Pro.</string>
+</resources>
